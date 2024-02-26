@@ -1,4 +1,4 @@
-### How to use
+# How to use
 
 ## Installing
 * Start by opening the 'WikiDeskAppSetup.exe' file to install the program.
