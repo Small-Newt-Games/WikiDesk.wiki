@@ -1,7 +1,8 @@
 # How to use
 
 ## Installing
-* Start by opening the 'WikiDeskAppSetup.exe' file to install the program.
+* Download the 'WikiDeskAppSetup.exe' file from the [Releases](https://github.com/Small-Newt-Games/WikiDesk/releases/) page.
+* Open 'WikiDeskAppSetup.exe' file to install the program.
 * Open your start menu and type 'Wiki' in the search bar.
 * Open the 'WikiDesk' application.
 
