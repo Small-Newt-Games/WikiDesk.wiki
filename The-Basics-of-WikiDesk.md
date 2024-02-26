@@ -15,3 +15,4 @@
 
 ## Additional Features
 * To open the current wiki page in your browser, click the button that reads: 'Open Page in Browser'
+* To change your Wiki source, click the button that reads: 'Change Wiki'
